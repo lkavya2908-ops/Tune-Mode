@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUNEMOOD - உங்கள் மனநிலைக்கு இசை</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <span class="logo-icon">♪</span>
+                <h1>TUNEMOOD</h1>
+            </div>
+            <p class="tagline">உங்கள் மனநிலைக்கு ஏற்ற தமிழ் இசை</p>
+        </header>
+
+        <section class="mood-section" id="moodSection">
+            <h2 class="section-title">உங்கள் மனநிலையை தேர்வு செய்யவும்</h2>
+            <div class="mood-grid" id="moodGrid"></div>
+        </section>
+
+        <section class="songs-section" id="songsSection" style="display:none;">
+            <div class="songs-header">
+                <button class="back-btn" id="backBtn">← பின்</button>
+                <h2 class="current-mood-title" id="currentMoodTitle"></h2>
+            </div>
+            <div class="songs-list" id="songsList"></div>
+        </section>
+
+        <footer class="player-bar" id="playerBar" style="display:none;">
+            <div class="player-info">
+                <div class="player-song-details">
+                    <span class="player-song-name" id="playerSongName"></span>
+                    <span class="player-artist-name" id="playerArtistName"></span>
+                    <div class="status-msg" id="statusMsg"></div>
+                </div>
+                <div class="player-controls">
+                    <button class="ctrl-btn" id="prevBtn">⏮</button>
+                    <button class="ctrl-btn play-btn" id="playBtn">▶</button>
+                    <button class="ctrl-btn" id="nextBtn">⏭</button>
+                </div>
+                <div class="player-progress">
+                    <span class="time" id="currentTime">0:00</span>
+                    <div class="progress-bar" id="progressBar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="time" id="totalTime">0:00</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="particle-container" id="particleContainer"></div>
+    <script src="script.js"></script>
+</body>
+</html>
